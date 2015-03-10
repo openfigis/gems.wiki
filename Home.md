@@ -1,6 +1,6 @@
 Welcome to the GEMS wiki!
 
-[GEMS](https://github.com/openfigis/gems/wiki) - **G**IS **E**nforcing **M**etadata & **S**emantics, is a piece of Java software currently developed by the [FAO Fishery & Aquaculture department](http://www.fao.org/fishery) to perform the batch **creation** and **web-publication** of GIS layers and their associated metadata.
+[GEMS](https://github.com/openfigis/gems/wiki) - **G**IS **E**nforcing **M**etadata & **S**emantics, is a piece of Java software currently developed by the [FAO Fishery & Aquaculture Department](http://www.fao.org/fishery) to perform the batch **creation** and **web-publication** of GIS layers and their associated metadata.
 
 **Table of contents**
 
@@ -26,6 +26,22 @@ Welcome to the GEMS wiki!
 <a name="gems_objectives"/>
 ### 1. Context & Objectives
 ***
+
+The need to disseminate and describe properly GIS data across the web is growing, and becomes part of institutional objectives. Best practices are reinforced by the implementation of internationnally-recognized standards such as ISO and OGC, and regulations such as the EC INSPIRE directive. To reach these objectives and guarantee that standards are implemented and best practices followed, tools are needed with the data managers as main target audience.
+
+GEMS is one of these tools, and intends to **facilitate the co-management of GIS web data** (layers) and their **metadata description**, in an **operational**, **iterative** & **cost-efficient** approach. GEMS is born from an initial brainstorming in the [FIGIS](http://www.fao.org/fishery/figis) team that highlighted the **need to improve the public dissemination of GIS products** and **guarantee its data provenance**. Its implementation started within the [i-Marine Data e-Infrastructure Initiative for Fisheries Management and Conservation of Marine Living Resources](http://www.i-marine.eu/Pages/Home.aspx).
+
+The GEMS initiative is directly inspired by the objective to **promote** and **implement international standards** (OGC, ISO) and follow other approaches like INSPIRE. In this sense, GEMS has benefited from the fruitful interactions within the [i-Marine geospatial working group](http://wiki.i-marine.eu/index.php/Geospatial_cluster), especially with the [French IRD Institute](http://www.ecoscopebc.ird.fr) with which [guidelines](http://wiki.i-marine.eu/index.php/OGC/ISO_Publishing_guidelines_for_Data_and_Services_Providers) were jointly prepared.
+
+GEMS also builds its strengh by **interacting with**:
+* **Fishery & Marine institutions**: [French IRD Institute](http://www.ecoscopebc.ird.fr), [VLIZ Flanders Marine Institute](http://www.vliz.be/)
+* **GIS developement communities**: through its contribution (user feedback, software developement) to well-established open-source projects such as [Apache SIS](http://sis.apache.org/), [GeoToolKit](http://www.geotoolkit.org/) and [geoserver-manager](https://github.com/geosolutions-it/geoserver-manager/wiki)
+* **Other technology-oriented communities**: connecting the GIS ''world'' with others such as Linked Open Data, e.g. the [Grade](https://github.com/gradesystem) initiative 
+
+Initially developed for publishing GIS metadata for the FAO FI GIS data collections (e.g. _aquatic species distributions_, _RFB competence areas_, etc), its use goes now beyond FAO FI as external partners use or plan to use it.
+
+The objective is to make its development as collaborative as possible. Hence, this tool tends to be generic, to make it usable by other institutions that have established partnership with the [FAO Fishery & Aquaculture Department](http://www.fao.org/fishery). Among the institutions that might benefit of this tool and possibly contribute to its development, we can cite the [VLIZ Flanders Marine Institute](http://www.vliz.be/), where the tool is currently applied to the GIS collection of _Exclusive Economic Zones_ (EEZ).<br>
+
 
 <a name="gems_overview"/>
 ### 2. Overview
