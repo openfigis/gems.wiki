@@ -55,9 +55,17 @@ The objective is to make its development as collaborative as possible. Hence, th
 <a name="gems_story_collections"/>
 #### 3.1 GIS Data collections disseminated with GEMS
 
+This section gives an inventory of GIS data collections managed with GEMS, with a strong association established between geographic servers and metadata catalogues:
+
+Collection | Organization | Status | Nb of Records
+-----------|--------------|--------|--------------
+FAO Aquatic species distributions|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|791
+RFB geographic competence areas|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|49
+Exclusive Economic Zones|[VLIZ Flanders Marine Institute](http://www.vliz.be/)|publicly available|249
+Vulnerable Marine Ecosystems|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|244
+
 <a name="gems_story_geolod"/>
 #### 3.2 Introducing a methodology for enabling a Geo Linked Open Data
-
 
 So far, Linked Open Data systems such as the FAO **F**ishery **L**inked **O**pen **D**ata (FLOD) hav been handling and disseminating domain data graphs. The geographic nature of some domain data (e.g. FAO areas, countries), the need to associate specific geographic distributions to domain information (e.g. distributions of species) and the important and growing role of OGC standards in disseminating geographic information, together with the need to interconnect existing information systems (with their respective roles), require to think on how Linked Open Data systems may be interconnected with OGC-based information systems.
 
