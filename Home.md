@@ -47,6 +47,16 @@ The objective is to make its development as collaborative as possible. Hence, th
 ### 2. Overview
 ***
 
+GEMS is a tool that ***makes easy the GIS data dissemination in a standard way***. It provides:
+* a framework to proceed to a **strong association between** a GIS **data** (in a geographic server) and its **metadata** description (in a metadata catalogue), where both resources are not managed in a scattered way but unified through the notion of layer/metadata _pair_.
+* a **simple command line tool** to proceed to the batch publication of GIS layer/metadata pairs. This simplicity higlights the operativeness & cost-efficiency of the GEMS initiative.
+* a **single configuration file** where to specify both data/collection characteristics & metadata content template
+
+GEMS extends its power providing a **bridge to related web information systems** with:
+* the **capacity to annotate GIS resources with external resource identifiers**, such as Linked Open Data (LOD) URIs, for establishing bridges with external information systems and hence facilitate new paths for discovering geographic data.
+* the **capacity to provide multiple bridges to external web-resources**, for each GIS published product, to existing information systems and applications including: geographic server (for map visualization & data download), factsheet resources, thematic FIGIS map viewers, and Linked Open Data.
+* the **guaranty to comply with standards** such as OGC, ISO and the INSPIRE directive
+
 
 <a name="gems_stories"/>
 ### 3. Success stories
