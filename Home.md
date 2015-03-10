@@ -96,9 +96,7 @@ Such methodology has been successfully introduced and applied in the [SmartFish 
 <a name="gems_standards_tomorrow"/>
 #### 4.2  Tomorrow
 
-* It is expected to give to GEMS the capacity to handle **standard codelists**. It is also expected to unify this and enable a unique collection-independent GEMS _middleware_ to inherit LOD information and annotate GEMS products.
-
-In both cases, the exploitation of [Virtual-Repository](https://github.com/virtual-repository) format abstraction libraries and [Grade](https://github.com/gradesystem) outcomes could be an asset: The [Virtual-Repository](https://github.com/virtual-repository), through its plugins, provides a way to make easier the consumption of codelists, and [Grade](https://github.com/gradesystem) may provide a single and standard (SPARQL) service-based functionality to provide LOD identifiers for annotating GIS resources.
+* It is expected to give to GEMS the capacity to handle **standard codelists**. It is also expected to unify this and enable a unique collection-independent GEMS _middleware_ to inherit LOD information and annotate GEMS products. In both cases, the exploitation of [Virtual-Repository](https://github.com/virtual-repository) format abstraction libraries and [Grade](https://github.com/gradesystem) outcomes could be an asset: The [Virtual-Repository](https://github.com/virtual-repository), through its plugins, provides a way to make easier the consumption of codelists, and [Grade](https://github.com/gradesystem) may provide a single and standard (SPARQL) service-based functionality to provide LOD identifiers for annotating GIS resources.
 
 * It is expected to implement standard revisions for geographic information, e.g. ISO 19115:2014
 
@@ -121,6 +119,16 @@ The tool has been developed in close linkage with the FAO Fishery Linked Open Da
 
 <a name="gems_logic"/>
 #### 5.3 Business logic
+
+*The configuration file is read by the application, and used to configure the batch GEMS publication process.
+*The reference entity codelist specified in the configuration file is parsed. An iteration is made on this reference codelist using the codelist parser
+
+For each entity code:
+*the source GIS data collection layer is filtered on the attribute(s) specified in the configuration file.
+*geo-properties are computed using a dedicated Feature Client. Properties include: CRS (Coordinate Reference System), Feature count, Envelope (actual data & preview), time extent. These properties are used both as layer properties (in Geoserver) and as metadata elements (in Geonetwork)
+*the metadata is built using the metadata content template retrieved from the configuration file, and published in the metadata catalogue. At this runtime, OGC WxS resources specified in the metadata are 'offline'
+*the filtered GIS layer is published in Geoserver. It makes online the OGC resources specified in the metadata
+
 
 <a name="gems_dev"/>
 ### 6. GEMS Technical specifications
