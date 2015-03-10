@@ -88,8 +88,19 @@ Such methodology has been successfully introduced and applied in the [SmartFish 
 <a name="gems_standards_today"/>
 #### 4.1  Today
 
+* **'''OGC standards**: GEMS intends to align with internationally recognized standards, including OGC (WMS, WFS, CSW) and ISO (ISO 19115-19139)
+* **INSPIRE**: The development is also aimed to be compliant with the INSPIRE directive in term of metadata validation 
+* **Codelists**: No standard is currently used for handling entity codelists, also given the heterogeneity of datasources, protocols & formats.
+* **Linked Open Data annotation**: The capacity to annotate GIS resources with LOD identifiers still relies on scattered collection-specific services. No standard is currently implemented in GEMS for the exploitation of LOD information, but the annotation itself is compliant with OGC standards.
+
 <a name="gems_standards_tomorrow"/>
 #### 4.2  Tomorrow
+
+* It is expected to give to GEMS the capacity to handle **standard codelists**. It is also expected to unify this and enable a unique collection-independent GEMS _middleware_ to inherit LOD information and annotate GEMS products.
+
+In both cases, the exploitation of [Virtual-Repository](https://github.com/virtual-repository) format abstraction libraries and [Grade](https://github.com/gradesystem) outcomes could be an asset: The [Virtual-Repository](https://github.com/virtual-repository), through its plugins, provides a way to make easier the consumption of codelists, and [Grade](https://github.com/gradesystem) may provide a single and standard (SPARQL) service-based functionality to provide LOD identifiers for annotating GIS resources.
+
+* It is expected to implement standard revisions for geographic information, e.g. ISO 19115:2014
 
 <a name="gems_use"/>
 ### 5. Understanding GEMS
