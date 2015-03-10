@@ -166,10 +166,10 @@ The configuration file is read by the application, and used to configure the bat
 The reference entity codelist specified in the configuration file is parsed. An iteration is made on this reference codelist using the codelist parser
 
 For each entity code:
-*the source GIS data collection layer is filtered on the attribute(s) specified in the configuration file.
-*geo-properties are computed using a dedicated Feature Client. Properties include: CRS (Coordinate Reference System), Feature count, Envelope (actual data & preview), time extent. These properties are used both as layer properties (in Geoserver) and as metadata elements (in Geonetwork)
-*the metadata is built using the metadata content template retrieved from the configuration file, and published in the metadata catalogue. At this runtime, OGC WxS resources specified in the metadata are 'offline'
-*the filtered GIS layer is published in Geoserver. It makes online the OGC resources specified in the metadata
+* the source GIS data collection layer is filtered on the attribute(s) specified in the configuration file.
+* geo-properties are computed using a dedicated Feature Client. Properties include: CRS (Coordinate Reference System), Feature count, Envelope (actual data & preview), time extent. These properties are used both as layer properties (in Geoserver) and as metadata elements (in Geonetwork)
+* the metadata is built using the metadata content template retrieved from the configuration file, and published in the metadata catalogue. At this runtime, OGC WxS resources specified in the metadata are 'offline'
+* the filtered GIS layer is published in Geoserver. It makes online the OGC resources specified in the metadata
 
 
 <a name="gems_dev"/>
