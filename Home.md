@@ -209,5 +209,18 @@ The XML Configuration model is based on [XStream](http://xstream.codehaus.org/)
 <a name="gems_perspectives"/>
 #### 6.3 Known limitations / Perspectives
 
+
+**Modelling**
+
+For each new entity collection for which the metadata have to be created/published, a subclass implementing the CodelistParser interface has to be implemented. This is due to the heterogeneity of the codelist datasource, protocols and format. An additional class is often implemented together to retrieve information from FLOD. Future workshould lead to simplify these implementation requirements, by mapping completely the entity concept to a well-known semantic entity concept, modelled in a semantic ontology. Exploiting the iMarine Top Level Ontology might be considered.
+
+**Data / Metadata publication**
+
+The tool requires to publish the GIS layers in a spatial database datastore (successfully tested on Oracle and PostGIS datastores). Future work could support shapefile as target datastore (sucessfully tested locally, but requiring collaborating with the geoserver-manager to make the enhancements publicly available)
+
+At now, the tool only supports data publication into GeoServer, and metadata publication in GeoNetwork, by relying on the Java libraries geoserver-manager and geonetwork manager. Future work could include other OGC-compliant softwares but that have different publication requirements. A possible use case would be to support Constellation geographic server & MDWeb metadata catalogue
+
 <a name="gems_sourcecode"/>
 #### 6.4 Source code
+
+The GEMS source code is hosted and managed in the Openfigis github repository: [https://github.com/openfigis/gems](https://github.com/openfigis/gems).
