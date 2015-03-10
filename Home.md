@@ -47,6 +47,7 @@ The objective is to make its development as collaborative as possible. Hence, th
 ### 2. Overview
 ***
 
+
 <a name="gems_stories"/>
 ### 3. Success stories
 ***
@@ -56,6 +57,21 @@ The objective is to make its development as collaborative as possible. Hence, th
 
 <a name="gems_story_geolod"/>
 #### 3.2 Introducing a methodology for enabling a Geo Linked Open Data
+
+
+So far, Linked Open Data systems such as the FAO **F**ishery **L**inked **O**pen **D**ata (FLOD) hav been handling and disseminating domain data graphs. The geographic nature of some domain data (e.g. FAO areas, countries), the need to associate specific geographic distributions to domain information (e.g. distributions of species) and the important and growing role of OGC standards in disseminating geographic information, together with the need to interconnect existing information systems (with their respective roles), require to think on how Linked Open Data systems may be interconnected with OGC-based information systems.
+
+Geographic information is today disseminated in the web through well-known internationally recognized standards such as OGC and ISO. This involves mainly instances of _geographic server_ and _metadata catalogue_. _GIS metadata_ are commonly used as the _product_ discovered and browsed by the user, and acts as the _data provider_ in the sense the GIS _data_ is accessed through the _metadata_ which provides all the information required to interrogate the _geographic server_.
+
+In order to insert within this well-known and commonly used GIS product dissemination strategy, a **methodology** has been drafted **to connect Linked Open Data**, and **provide a new path to discover geographic data**.
+
+This methodology relies on the fact a GIS _resource_ can be identified with a _Unique Resource Identifier_, and introduces a 2-step communication process between GIS information systems (through GEMS) and a Linked Open Data system:
+* GEMS publish each GIS product, based on some domain information (e.g. a species), and asks to the LOD system for its identifier. This is made by web-service(s). With the LOD identifiers given, GEMS annotates its GIS products.
+* FLOD asks to the GIS information systems for a list of GIS products for a particular collection (e.g. list of species distributions). Such list results in a _mapping data_ giving combination between _GIS metadata_ and _LOD_ identifiers. Hence, FLOD can easily associate geographic references to existing domain graphs.
+
+Having **LOD domain graphs associated with geographic references**, through OGC standards, applications based on Linked Open Data can **easily inherit geographic information**, **display maps**, **query data**, without any information _a priori_ on which data to query and where to find it!
+
+Such methodology has been successfully introduced and applied in the [SmartFish Chimaera data portal](http://smartfish.d4science.org), enabling discovery and display of geographic distributions of species, based on the indexing of documents describing species information.
 
 <a name="gems_standards"/>
 ### 4. Promoting & Implementing standards
