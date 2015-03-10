@@ -33,23 +33,47 @@ Welcome to the GEMS wiki!
 ### 3. Success stories
 ***
 
+<a name="gems_story_collections"/>
+#### 3.1 GIS Data collections disseminated with GEMS
+
+<a name="gems_story_geolod"/>
+#### 3.2 Introducing a methodology for enabling a Geo Linked Open Data
+
 <a name="gems_standards"/>
 ### 4. Promoting & Implementing standards
 ***
+
+<a name="gems_standards_today"/>
+#### 4.1  Today
+
+<a name="gems_standards_tomorrow"/>
+#### 4.2  Tomorrow
 
 <a name="gems_use"/>
 ### 5. Understanding GEMS
 ***
 
+<a name="gems_concepts"/>
+#### 5.1  Concepts
+
+<a name="gems_howto"/>
+#### 5.2 How to use it
+
+<a name="gems_logic"/>
+#### 5.3 Business logic
+
 <a name="gems_dev"/>
 ### 6. GEMS Technical specifications
 ***
 
-<a name="install_guide"/>
-#### 6.1 How to install RSDMX in R
+<a name="gems_architecture"/>
+#### 6.1  Software Architecture
 
-<a name="install_guide"/>
-#### 6.1 How to install RSDMX in R
+<a name="gems_technologies"/>
+#### 6.2 Third-party Technologies
 
-<a name="install_guide"/>
-#### 6.1 How to install RSDMX in R
+<a name="gems_perspectives"/>
+#### 6.3 Known limitations / Perspectives
+
+<a name="gems_sourcecode"/>
+#### 6.4 Source code
