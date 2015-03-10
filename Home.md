@@ -117,11 +117,53 @@ The tool has been developed in close linkage with the FAO Fishery Linked Open Da
 <a name="gems_howto"/>
 #### 5.2 How to use it
 
+##### Pre-requisites
+
+At now, GEMS requires: 
+* a GeoServer instance (>= 2.1.x)
+* a GeoNetwork instance 
+* a spatial database geographic server datastore as the layer publication is based on virtual SQL view layers (Geoserver). The layer publication intends to be extended to shapefile publication. 
+* a reference code list of the entity collection. At now, the tool uses specific parsing for each codelist as reference lists are different and do not follow standards. Hence, according to the data collection, the Java library will be enriched with a specific _codelist parser_.
+
+##### Command Line tool
+
+GEMS includes a simple Java application that can be run as **'''command line** for managing data collections:
+Such application accepts a **single input** ie a _XML configuration file_ which handles different sets of settings required to configure the GEMS publication.
+
+**Settings**
+
+Set of settings required to configure the GEMS publication. The settings are splitted into 3 parts: 
+
+_Geographic Server settings_
+* _Connection_: Url, user, password
+* _Source info_: workspace, layer, attribute(s)
+* _Target info_: workspace, datastore, layer prefix, publication type
+* _Base layers_ (for metadata thumbnail): list of workspace/layer pairs
+
+_Metadata Catalogue settings_
+* _Connection_: URL, user, password
+
+_Publication settings_
+* _Actions_: publish/unpublish, force (data, metadata)
+* _Codelist_: URL, parser (class name)
+
+**Metadata content (template)**
+
+Set of textual information to be used for all metadata being generated 
+* collection name & URL
+* Base title, abstract, purpose, methodology, supplementary info
+* Thesaurus, topic categories
+* License, disclaimer
+* Organization & individual contacts
+
+See the [configuration example](https://github.com/openfigis/gems/blob/master/model/src/main/resources/config/metadataConfig.xml) for details on how to configure GEMS.
+
 <a name="gems_logic"/>
 #### 5.3 Business logic
 
-*The configuration file is read by the application, and used to configure the batch GEMS publication process.
-*The reference entity codelist specified in the configuration file is parsed. An iteration is made on this reference codelist using the codelist parser
+The configuration file is read by the application, and used to configure the batch GEMS publication process.
+
+The reference entity codelist specified in the configuration file is parsed. An iteration is made on this reference codelist using the codelist parser
 
 For each entity code:
 *the source GIS data collection layer is filtered on the attribute(s) specified in the configuration file.
