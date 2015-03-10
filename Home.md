@@ -1,5 +1,7 @@
 Welcome to the GEMS wiki!
 
+[GEMS](https://github.com/openfigis/gems/wiki) - **G**IS **E**nforcing **M**etadata & **S**emantics, is a piece of Java software currently developed by the [FAO Fishery & Aquaculture department](http://www.fao.org/fishery) to perform the batch **creation** and **web-publication** of GIS layers and their associated metadata.
+
 **Table of contents**
 
 [**1. Context & Objectives**](#gems_objectives)<br/>
