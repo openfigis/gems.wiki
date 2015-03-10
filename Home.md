@@ -88,7 +88,7 @@ Such methodology has been successfully introduced and applied in the [SmartFish 
 <a name="gems_standards_today"/>
 #### 4.1  Today
 
-* **'''OGC standards**: GEMS intends to align with internationally recognized standards, including OGC (WMS, WFS, CSW) and ISO (ISO 19115-19139)
+* **OGC standards**: GEMS intends to align with internationally recognized standards, including OGC (WMS, WFS, CSW) and ISO (ISO 19115-19139)
 * **INSPIRE**: The development is also aimed to be compliant with the INSPIRE directive in term of metadata validation 
 * **Codelists**: No standard is currently used for handling entity codelists, also given the heterogeneity of datasources, protocols & formats.
 * **Linked Open Data annotation**: The capacity to annotate GIS resources with LOD identifiers still relies on scattered collection-specific services. No standard is currently implemented in GEMS for the exploitation of LOD information, but the annotation itself is compliant with OGC standards.
