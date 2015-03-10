@@ -179,8 +179,32 @@ For each entity code:
 <a name="gems_architecture"/>
 #### 6.1  Software Architecture
 
+
+GEMS is a Java software. Its architecture is based on Maven, containing 6 modules:
+
+module name | description
+------------|------------
+gems-main|Defines the type of objects that will be used by the application. Relies mainly on the concepts of **GeographicEntity** and **GeographicMetaObject**
+gems-model|Defines the GEMS configuration model (including the **settings** and **metadata template**), together with an XML simple representation of this model
+gems-feature|Provides the functionalities to retrieve data and compute geoproperties including: feature count, envelope (actual & preview), time extent, crs. This module relies a feature client framework and currently provides a powerful GeoAPI-compliant WFS client enabling gzip compression to retrieve data from the web.
+gems-publisher|Provides the functionalities to publish the data (in GeoServer) and metadata (in GeoNetwork)
+gems-collection|Handles the collection-specific code to prepare (currently made of a **codelist parser** and some business code to retrieve LOD information - for annotation purpose -)
+gems-application|Main application (Shaded JAR) for using GEMS as command line tool 
+
 <a name="gems_technologies"/>
 #### 6.2 Third-party Technologies
+
+GEMS is currently tailored for publishing data in GeoServer and metadata GeoNetwork
+
+Geospatial features of Gems are based on [Apache SIS](http://sis.apache.org/) and [GeoToolKit](http://www.geotoolkit.org/) (for those features that have not been yet integrated in [Apache SIS](http://sis.apache.org/))
+
+The GEMS WFS Feature client relies on the [Java API for RESTful Services (JAX-RS)](https://jax-rs-spec.java.net/) and [Jersey](https://jersey.java.net/), and [GeoToolKit](http://www.geotoolkit.org/) for implementing the GeoAPI 
+
+Publication client libraries used are:
+* [geoserver-manager](https://github.com/geosolutions-it/geoserver-manager/wiki) (with active participation to its development)
+* [geonetwork-manager](https://github.com/geosolutions-it/geonetwork-manager/wiki)
+
+The XML Configuration model is based on [XStream](http://xstream.codehaus.org/)
 
 <a name="gems_perspectives"/>
 #### 6.3 Known limitations / Perspectives
