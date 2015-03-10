@@ -15,5 +15,5 @@
 [**6. GEMS Technical specifications**](#gems_dev)<br/>
 [6.1 Software architecture](#gems_architecture)<br/>
 [6.2 Third-party Technologies](#gems_technologies)<br/>
-[6.3 Known limitations / Perspectives](#gems_perspectives)<br/>
+[6.3 Limitations / Perspectives](#gems_perspectives)<br/>
 [6.4 Source code](#gems_sourcecode)<br/>
