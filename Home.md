@@ -16,11 +16,12 @@ Welcome to the GEMS wiki!
 [5.1 Concepts](#gems_concepts)<br/>
 [5.2 How to use it](#gems_howto)<br/>
 [5.2 Business logic](#gems_logic)<br/>
-[**6. GEMS Technical specifications**](#gems_dev)<br/>
+[**6. Developing GEMS**](#gems_dev)<br/>
 [6.1 Software architecture](#gems_architecture)<br/>
 [6.2 Third-party Technologies](#gems_technologies)<br/>
 [6.3 Limitations / Perspectives](#gems_perspectives)<br/>
 [6.4 Source code](#gems_sourcecode)<br/>
+[6.4 Issue reporting](#gems_issues)<br/>
 
 <a name="gems_objectives"/>
 ### 1. Context & Objectives
@@ -182,7 +183,7 @@ For each entity code:
 
 
 <a name="gems_dev"/>
-### 6. GEMS Technical specifications
+### 6. Developing GEMS
 ***
 
 <a name="gems_architecture"/>
@@ -233,3 +234,8 @@ At now, the tool only supports data publication into GeoServer, and metadata pub
 #### 6.4 Source code
 
 The GEMS source code is hosted and managed in the Openfigis github repository: [https://github.com/openfigis/gems](https://github.com/openfigis/gems).
+
+<a name="gems_issues"/>
+#### 6.4 Issue reporting
+
+Issues can be reported at [https://github.com/openfigis/gems/issues](https://github.com/openfigis/gems/issues).
