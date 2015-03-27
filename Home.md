@@ -197,6 +197,7 @@ module name | description
 gems-main|Defines the type of objects that will be used by the application. Relies mainly on the concepts of **GeographicEntity** and **GeographicMetaObject**
 gems-model|Defines the GEMS configuration model (including the **settings** and **metadata template**), together with an XML simple representation of this model
 gems-feature|Provides the functionalities to retrieve data and compute geoproperties including: feature count, envelope (actual & preview), time extent, crs. This module relies a feature client framework and currently provides a powerful GeoAPI-compliant WFS client enabling gzip compression to retrieve data from the web.
+gems-lod|Provides the functionalities to retrieve Linked-Open-Data (LOD) information such as coded entity uris.
 gems-publisher|Provides the functionalities to publish the data (in GeoServer) and metadata (in GeoNetwork)
 gems-collection|Handles the collection-specific code to prepare (currently made of a **codelist parser** and some business code to retrieve LOD information - for annotation purpose -)
 gems-application|Main application (Shaded JAR) for using GEMS as command line tool 
