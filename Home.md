@@ -1,7 +1,7 @@
 Welcome to the GEMS wiki!
 
 [GEMS](https://github.com/openfigis/gems/wiki) - **G**IS **E**nforcing **M**etadata & **S**emantics, is a piece of Java software currently developed by the [FAO Fishery & Aquaculture Department](http://www.fao.org/fishery) to perform the batch **creation** and **web-publication** of GIS layers and their associated metadata.
-
+Busine
 **Table of Contents**
 
 [**1. Context & Objectives**](#gems_objectives)<br/>
@@ -178,7 +178,7 @@ See the [configuration example](https://github.com/openfigis/gems/blob/master/mo
 
 The configuration file is read by the application, and used to configure the batch GEMS publication process.
 
-The reference entity codelist specified in the configuration file is parsed. An iteration is made on this reference codelist using the codelist parser
+The reference entity codelist (list of ``GeographicEntity``) specified in the configuration file is parsed. An iteration is made on this reference codelist using the codelist parser.
 
 For each entity code:
 * the source GIS data collection layer is filtered on the attribute(s) specified in the configuration file.
@@ -186,6 +186,9 @@ For each entity code:
 * the metadata is built using the metadata content template retrieved from the configuration file, and published in the metadata catalogue. At this runtime, OGC WxS resources specified in the metadata are 'offline'
 * the filtered GIS layer is published in Geoserver. It makes online the OGC resources specified in the metadata
 
+Validation:
+* In case the validation ``inspire`` property is enabled, GEMS will test the INSPIRE metadata compliance (by contacting the official INSPIRE metadata validator), and report the completeness indicator (% of compliance) and eventual INSPIRE issues.
+* In case the validation ``strict`` property is enabled, an invalid INSPIRE metadata will abort the GEMS publication process for the entity considered. It is recommended to set this property to ``false``.
 
 <a name="gems_dev"/>
 ### 6. Developing GEMS
