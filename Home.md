@@ -132,7 +132,7 @@ The tool has been developed in close linkage with the FAO Fishery Linked Open Da
 
 At now, GEMS requires: 
 * a GeoServer instance (>= 2.1.x)
-* a GeoNetwork instance 
+* a GeoNetwork instance (>= 2.6.x, <= 2.10.x)
 * a spatial database geographic server datastore as the layer publication is based on virtual SQL view layers (Geoserver). The layer publication intends to be extended to shapefile publication. 
 * a reference code list of the entity collection. At now, the tool uses specific parsing for each codelist as reference lists are different and do not follow standards. Hence, according to the data collection, the Java library will be enriched with a specific _codelist parser_.
 
@@ -157,6 +157,10 @@ _Metadata Catalogue settings_
 _Publication settings_
 * _Actions_: publish/unpublish, force (data, metadata)
 * _Codelist_: URL, parser (class name)
+
+_Validation settings_
+* _inspire_: if INSPIRE metadata validation has to be performed
+* _strict_: if the publication has to be aborted in case metadata is not valid
 
 **Metadata content (template)**
 
@@ -191,7 +195,7 @@ For each entity code:
 #### 6.1  Software Architecture
 
 
-GEMS is a Java software. Its architecture is based on Maven, containing 6 modules:
+GEMS is a Java software. Its architecture is based on Maven, containing 7 modules:
 
 module name | description
 ------------|------------
@@ -200,6 +204,7 @@ gems-model|Defines the GEMS configuration model (including the **settings** and 
 gems-feature|Provides the functionalities to retrieve data and compute geoproperties including: feature count, envelope (actual & preview), time extent, crs. This module relies a feature client framework and currently provides a powerful GeoAPI-compliant WFS client enabling gzip compression to retrieve data from the web.
 gems-lod|Provides the functionalities to retrieve Linked-Open-Data (LOD) information such as coded entity uris.
 gems-publisher|Provides the functionalities to publish the data (in GeoServer) and metadata (in GeoNetwork)
+gems-validation|Provides functionalities to validate the metadata according to INSPIRE metadata specifications (by interacting with the official online [INSPIRE metadata validator](http://inspire-geoportal.ec.europa.eu/validator2))
 gems-collection|Handles the collection-specific code to prepare (currently made of a **codelist parser** and some business code to retrieve LOD information - for annotation purpose -)
 gems-application|Main application (Shaded JAR) for using GEMS as command line tool 
 
