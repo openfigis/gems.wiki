@@ -21,7 +21,8 @@ Welcome to the GEMS wiki!
 [6.2 Third-party Technologies](#gems_technologies)<br/>
 [6.3 Limitations / Perspectives](#gems_perspectives)<br/>
 [6.4 Source code](#gems_sourcecode)<br/>
-[6.4 Issue reporting](#gems_issues)<br/>
+[6.5 Issue reporting](#gems_issues)<br/>
+[6.6 Fundings](#gems_fundings)<br/>
 
 <a name="gems_objectives"/>
 ### 1. Context & Objectives
@@ -246,6 +247,19 @@ At now, the tool only supports data publication into GeoServer, and metadata pub
 The GEMS source code is hosted and managed in the Openfigis github repository: [https://github.com/openfigis/gems](https://github.com/openfigis/gems).
 
 <a name="gems_issues"/>
-#### 6.4 Issue reporting
+#### 6.5 Issue reporting
 
 Issues can be reported at [https://github.com/openfigis/gems/issues](https://github.com/openfigis/gems/issues).
+
+<a name="gems_fundings"/>
+#### 6.6. Fundings
+
+GEMS has been funded by:
+
+* the UN FAO FI Department, as part of the [Fisheries Global Information System](http://www.fao.org/fishery/topic/18042/en) (FIGIS)
+
+[![FIGIS](http://www.fao.org/figis/servlet/IRS?iid=17437)](http://www.fao.org/fishery/topic/18042/e)
+
+* the EC FP7 [i-Marine](http://www.i-marine.eu/Pages/Home.aspx) project
+
+[![i-Marine](http://www.i-marine.eu/img/iMarine_Logo.png)](http://www.i-marine.eu/Pages/Home.aspx)
