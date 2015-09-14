@@ -70,11 +70,11 @@ This section gives an inventory of GIS data collections managed with GEMS, with 
 
 Collection | Organization | Status | Nb of Records
 -----------|--------------|--------|--------------
-FAO Aquatic species distributions|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|791
-RFB geographic competence areas|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|49
+FAO Aquatic species distributions|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|**874**
+RFB geographic competence areas|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **49**
 Exclusive Economic Zones|[VLIZ Flanders Marine Institute](http://www.vliz.be/)|publicly available|249
-Vulnerable Marine Ecosystems|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|244
-FAO major fishing areas for statistical purpose|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|coming soon|
+Vulnerable Marine Ecosystems|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **244**
+FAO major fishing areas for statistical purpose|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)| **coming soon**
 
 <a name="gems_story_geolod"/>
 #### 3.2 Introducing a methodology for enabling a Geo Linked Open Data
