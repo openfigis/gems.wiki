@@ -1,6 +1,6 @@
 Welcome to the GEMS wiki!
 
-[GEMS](https://github.com/openfigis/gems/wiki) - **G**IS **E**nforcing **M**etadata & **S**emantics, is a piece of Java software currently developed by the [FAO Fishery & Aquaculture Department](http://www.fao.org/fishery) to perform the batch **creation** and **web-publication** of GIS layers and their associated metadata.
+[GEMS](https://github.com/openfigis/gems/wiki) - **G**IS **E**nforcing **M**etadata & **S**emantics, is a piece of Java software currently developed by the [FAO Fishery & Aquaculture Department](http://www.fa2o.org/fishery) to perform the batch **creation** and **web-publication** of GIS layers and their associated metadata.
 
 **Table of Contents**
 
@@ -73,7 +73,7 @@ Collection | Organization | Status | Nb of Records
 FAO Aquatic species distributions|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|**874**
 RFB geographic competence areas|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **49**
 Exclusive Economic Zones|[VLIZ Flanders Marine Institute](http://www.vliz.be/)|publicly available|249
-Vulnerable Marine Ecosystems|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **244**
+Vulnerable Marine Ecosystems|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **248**
 FAO major fishing areas for statistical purpose|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)| **coming soon**
 
 <a name="gems_story_geolod"/>
