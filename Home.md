@@ -70,7 +70,7 @@ This section gives an inventory of GIS data collections managed with GEMS, with 
 
 Collection | Organization | Status | Nb of Records
 -----------|--------------|--------|--------------
-FAO Aquatic species distributions|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|**874**
+FAO Aquatic species distributions|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available|**887**
 RFB geographic competence areas|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **49**
 Exclusive Economic Zones|[VLIZ Flanders Marine Institute](http://www.vliz.be/)|publicly available|249
 Vulnerable Marine Ecosystems|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **248**
