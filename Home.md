@@ -74,7 +74,7 @@ FAO Aquatic species distributions|[FAO Fishery & Aquaculture Department](http://
 RFB geographic competence areas|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **49**
 Exclusive Economic Zones|[VLIZ Flanders Marine Institute](http://www.vliz.be/)|publicly available|249
 Vulnerable Marine Ecosystems|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)|publicly available| **248**
-FAO major fishing areas for statistical purpose|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)| **coming soon**
+FAO major fishing areas for statistical purpose|[FAO Fishery & Aquaculture Department](http://www.fao.org/fishery)| **419**
 
 <a name="gems_story_geolod"/>
 #### 3.2 Introducing a methodology for enabling a Geo Linked Open Data
